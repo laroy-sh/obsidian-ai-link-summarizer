@@ -18,7 +18,7 @@
     "summarizer"
   ],
   "author": "",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "dependencies": {
     "@anthropic-ai/sdk": "^1.11.0",
     "@google/genai": "^3.6.1",
