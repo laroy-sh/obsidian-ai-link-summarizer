@@ -20,7 +20,7 @@
   "author": "",
   "license": "LicenseRef-MITNC-1.0",
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.11.0",
+    "@anthropic-ai/sdk": "^1.22.0",
     "@google/genai": "^3.6.1",
     "openai": "^7.62.0"
   },
